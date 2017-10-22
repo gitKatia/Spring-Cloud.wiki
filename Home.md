@@ -13,7 +13,8 @@ It includes different sub-projects, like:
    * Zuul
 3. Spring Cloud Bus
 
-Spring Cloud Config component is a server which provides centralized, secured application configuration details.The application configuration is served-up over http.
+Spring Cloud Config component is a server which provides centralized, secured application configuration details.The application configuration is served-up over http to the microservices.
+One solution to store configuration information is using a git repository.
 
 
 
